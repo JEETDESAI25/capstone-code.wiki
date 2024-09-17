@@ -1,1 +1,1 @@
-Welcome to the capstone-code wiki!
+Welcome to the capstone wiki!
