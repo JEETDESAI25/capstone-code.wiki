@@ -24,3 +24,13 @@ Unite is a social media platform dedicated to amplifying social justice causes a
 
 - For Styling tailwindcss is been used.
 
+## Intial UI
+
+<img width="1307" alt="Screenshot 2024-10-01 at 1 05 02 PM" src="https://github.com/user-attachments/assets/3772278e-57b9-4142-86b8-2e0f9a3e7066">
+
+<img width="1307" alt="Screenshot 2024-10-01 at 1 05 17 PM" src="https://github.com/user-attachments/assets/4c65db2c-2d4f-41e5-8fe5-72dfa50fe993">
+
+<img width="716" alt="Screenshot 2024-10-01 at 1 05 42 PM" src="https://github.com/user-attachments/assets/f77331b2-0cbf-428e-a880-f056d09dfc42">
+
+
+
