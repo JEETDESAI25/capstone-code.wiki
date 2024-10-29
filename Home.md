@@ -21,6 +21,20 @@ In a world where social injustices can feel overwhelming and difficult to track,
 - The web app is build on Typescript.
 - For Styling tailwindcss is been used.
 
+# Getting Started
+1. Sign Up: Create an account with your email.
+2. Select Causes: Choose social justice topics you care about to personalize your feed.
+3. Explore Features:
+- News Feed: View real-time updates on your selected causes.
+- Current Events: Check trending issues.
+- Follow: Track causes and connect with like-minded users.
+4. Engage:
+- Share articles or posts.
+- Join conversations in the forums.
+- Report inappropriate content.
+5. Manage Settings:
+- Customize notifications and privacy controls under Settings.
+
 ## Intial UI
 <img width="1307" alt="Screenshot 2024-10-01 at 1 05 02 PM" src="https://github.com/user-attachments/assets/3772278e-57b9-4142-86b8-2e0f9a3e7066">
 <img width="1307" alt="Screenshot 2024-10-01 at 1 05 17 PM" src="https://github.com/user-attachments/assets/4c65db2c-2d4f-41e5-8fe5-72dfa50fe993">
