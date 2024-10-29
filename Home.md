@@ -4,7 +4,11 @@
 
 Unite is a social media platform dedicated to amplifying social justice causes and raising awareness about pressing global issues. It’s designed to educate and inform those who may not be fully aware of these critical topics, while also giving activists a powerful space to speak out, organize, and build momentum for their movements. With our campaign pages, users can easily follow specific causes, such as Black Lives Matter or Free Palestine, and stay updated on related developments and events. These campaign pages serve as hubs for activists to share updates, organize initiatives, and engage with a community of like-minded individuals, while users can explore and interact with content to deepen their understanding of the issues. Unite provides a platform for both learning and active participation, empowering everyone to make a difference.
 
-## Key Features
+## Unite's Relevance
+
+In a world where social injustices can feel overwhelming and difficult to track, Unite empowers users to stay informed on the causes they care about most. With a streamlined experience, Unite makes it easy to stay up-to-date on key issues, discover new perspectives, and find opportunities to take meaningful action. By connecting with a community of like-minded individuals, users can share insights, support each other, and amplify their impact—all in one dedicated space for social change.
+
+## Unique Features
 - Campaign pages for following causes like Black Lives Matter or Free Palestine.
 - Updates or related developments, events, and initiatives.
 - A Community hub where activists and users can engage, share updates and interact with content.
