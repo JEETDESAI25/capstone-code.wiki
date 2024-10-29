@@ -22,18 +22,27 @@ In a world where social injustices can feel overwhelming and difficult to track,
 - For Styling tailwindcss is been used.
 
 # Getting Started
-1. Sign Up: Create an account with your email.
-2. Select Causes: Choose social justice topics you care about to personalize your feed.
-3. Explore Features:
->  News Feed: View real-time updates on your selected causes.
-> Current Events: Check trending issues.
-> Follow: Track causes and connect with like-minded users.
-4. Engage:
-> Share articles or posts.
-> Join conversations in the forums.
-> Report inappropriate content.
-5. Manage Settings:
-> Customize notifications and privacy controls under Settings.
+
+1. **Sign Up**  
+   Create an account with your email to get started.
+
+2. **Select Causes**  
+   Choose the social justice topics you care about to personalize your feed.
+
+3. **Explore Features**
+   - **News Feed**: View real-time updates on your selected causes.
+   - **Current Events**: Check trending social issues in the "Current Events" tab.
+   - **Follow**: Track causes and connect with like-minded users.
+
+4. **Engage with the Community**
+   - **Share Content**: Post articles or updates related to your favorite causes.
+   - **Join Conversations**: Participate in discussions and connect with others.
+   - **Report Content**: Help maintain a positive environment by flagging inappropriate content.
+
+5. **Manage Settings**
+   - **Notifications**: Customize which updates you receive.
+   - **Privacy**: Control who can view your profile and activity under **Settings**.
+
 
 ## Intial UI
 <img width="1307" alt="Screenshot 2024-10-01 at 1 05 02 PM" src="https://github.com/user-attachments/assets/3772278e-57b9-4142-86b8-2e0f9a3e7066">
