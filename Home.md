@@ -1,25 +1,51 @@
-# Welcome to the Capstone wiki! Thank you for taking interest in this project
+# Welcome to the Capstone Wiki!
+
+Thank you for your interest in this project!
+
+---
 
 ## Unite - Social Justice Platform
 
-Unite is a social media platform dedicated to amplifying social justice causes and raising awareness about pressing global issues. It’s designed to educate and inform those who may not be fully aware of these critical topics, while also giving activists a powerful space to speak out, organize, and build momentum for their movements. With our campaign pages, users can easily follow specific causes, such as Black Lives Matter or Free Palestine, and stay updated on related developments and events. These campaign pages serve as hubs for activists to share updates, organize initiatives, and engage with a community of like-minded individuals, while users can explore and interact with content to deepen their understanding of the issues. Unite provides a platform for both learning and active participation, empowering everyone to make a difference.
+**Unite** is a dedicated social media platform for amplifying social justice causes and raising awareness on pressing global issues. This platform is designed to:
+
+- **Educate and Inform**: Empower users to learn about critical social topics.
+- **Amplify Activist Voices**: Provide a space for activists to speak out, organize, and build momentum.
+- **Build Community**: Connect like-minded individuals who are passionate about making a difference.
+
+With **campaign pages** for causes like **Black Lives Matter** and **Free Palestine**, users can follow specific movements, stay updated on developments, and engage with a community of allies. Each campaign page acts as a hub, allowing activists to organize initiatives, share updates, and inspire meaningful action. Unite is a platform where learning meets active participation, helping everyone contribute to real-world change.
+
+---
 
 ## Unite's Relevance
 
-In a world where social injustices can feel overwhelming and difficult to track, Unite empowers users to stay informed on the causes they care about most. With a streamlined experience, Unite makes it easy to stay up-to-date on key issues, discover new perspectives, and find opportunities to take meaningful action. By connecting with a community of like-minded individuals, users can share insights, support each other, and amplify their impact—all in one dedicated space for social change.
+In a world where social injustices can feel overwhelming, Unite empowers users to stay connected to the causes they care about. Our platform:
+
+- Makes it easy to stay informed on key issues.
+- Helps users discover new perspectives and insights.
+- Provides opportunities for meaningful engagement and action.
+
+By connecting with a community of like-minded individuals, users can amplify their impact, learn together, and create a dedicated space for social change.
+
+---
 
 ## Unique Features
-- Campaign pages for following causes like Black Lives Matter or Free Palestine.
-- Updates or related developments, events, and initiatives.
-- A Community hub where activists and users can engage, share updates and interact with content.
+
+- **Campaign Pages**: Follow causes like Black Lives Matter or Free Palestine, with dedicated updates and events.
+- **Community Hub**: Engage, share updates, and interact with other activists and allies.
+- **Content and Event Updates**: Stay updated on related developments, initiatives, and events.
+
+---
 
 ## Tech Stack
-- The platform will be built using Next.js for the frontend and backend.
-- Firebase will be used for data storage.
-- User authentication will be handled via Firebase as well.
-- Hosting and CI/CD Pipeline can be done by vercel as it integrates perfectly with Next.js
-- The web app is build on Typescript.
-- For Styling tailwindcss is been used.
+
+- **Frontend & Backend**: Built with Next.js for a streamlined user experience.
+- **Data Storage**: Powered by Firebase.
+- **User Authentication**: Secure login and profile management via Firebase.
+- **Hosting & CI/CD**: Managed by Vercel for seamless integration with Next.js.
+- **Language**: Developed in TypeScript for type safety and robustness.
+- **Styling**: Crafted with Tailwind CSS for a modern and responsive design.
+
+---
 
 # Getting Started
 
@@ -27,7 +53,7 @@ In a world where social injustices can feel overwhelming and difficult to track,
    Create an account with your email to get started.
 
 2. **Select Causes**  
-   Choose the social justice topics you care about to personalize your feed.
+   Choose social justice topics you care about to personalize your feed.
 
 3. **Explore Features**
    - **News Feed**: View real-time updates on your selected causes.
@@ -43,20 +69,31 @@ In a world where social injustices can feel overwhelming and difficult to track,
    - **Notifications**: Customize which updates you receive.
    - **Privacy**: Control who can view your profile and activity under **Settings**.
 
+---
 
-## Intial UI
-<img width="1307" alt="Screenshot 2024-10-01 at 1 05 02 PM" src="https://github.com/user-attachments/assets/3772278e-57b9-4142-86b8-2e0f9a3e7066">
-<img width="1307" alt="Screenshot 2024-10-01 at 1 05 17 PM" src="https://github.com/user-attachments/assets/4c65db2c-2d4f-41e5-8fe5-72dfa50fe993">
-<img width="716" alt="Screenshot 2024-10-01 at 1 05 42 PM" src="https://github.com/user-attachments/assets/f77331b2-0cbf-428e-a880-f056d09dfc42">
+## Initial UI
+
+![UI Screenshot 1](https://github.com/user-attachments/assets/3772278e-57b9-4142-86b8-2e0f9a3e7066)
+![UI Screenshot 2](https://github.com/user-attachments/assets/4c65db2c-2d4f-41e5-8fe5-72dfa50fe993)
+![UI Screenshot 3](https://github.com/user-attachments/assets/f77331b2-0cbf-428e-a880-f056d09dfc42)
+
+---
 
 ## Upcoming Updates
-- authentication
-- posts and account page
-- post interactions (likes, comments, etc.)
+
+- **Authentication**: Secure user login.
+- **Posts & Account Page**: User profiles and content sharing.
+- **Post Interactions**: Likes, comments, and more.
+
+---
 
 ## Future Changes
-- Offensive language filter
-- Event organization
-- Tailored suggestion algorithm
-- Current events page
 
+- **Offensive Language Filter**: Create a safe and respectful environment.
+- **Event Organization**: Coordinate and promote social justice events.
+- **Tailored Suggestion Algorithm**: Customized content suggestions.
+- **Current Events Page**: Real-time updates on social issues.
+
+---
+
+This guide provides an overview of Unite’s mission, features, and tech stack, along with a roadmap of what’s to come. Thank you for being part of the journey!
