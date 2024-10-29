@@ -1,4 +1,4 @@
-# Welcome to the Capstone Wiki!
+# Welcome to Unite's Wiki Page!
 
 Thank you for your interest in this project!
 
