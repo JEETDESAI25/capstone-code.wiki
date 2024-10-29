@@ -25,9 +25,9 @@ In a world where social injustices can feel overwhelming and difficult to track,
 1. Sign Up: Create an account with your email.
 2. Select Causes: Choose social justice topics you care about to personalize your feed.
 3. Explore Features:
--- News Feed: View real-time updates on your selected causes.
-- Current Events: Check trending issues.
-- Follow: Track causes and connect with like-minded users.
+- > News Feed: View real-time updates on your selected causes.
+- > Current Events: Check trending issues.
+- > Follow: Track causes and connect with like-minded users.
 4. Engage:
 - Share articles or posts.
 - Join conversations in the forums.
