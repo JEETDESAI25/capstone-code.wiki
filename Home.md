@@ -94,6 +94,13 @@ By connecting with a community of like-minded individuals, users can amplify the
 - **Tailored Suggestion Algorithm**: Customized content suggestions.
 - **Current Events Page**: Real-time updates on social issues.
 
+## About the Developers
+
+Unite was developed by a team who recognized the need for a single, accessible platform to learn about social justice causes. The idea sparked from realizing how scattered information about activism can be, making it difficult for newcomers to stay informed and engaged. Motivated by this gap, the team designed Unite to make social justice issues approachable and actionable for everyone.
+
+With backgrounds in technology and a commitment to positive change, the developers built Unite to empower users to connect, learn, and take meaningful action—all in one dedicated space.
+
+
 ---
 
 This guide provides an overview of Unite’s mission, features, and tech stack, along with a roadmap of what’s to come. Thank you for being part of the journey!
