@@ -2,8 +2,6 @@
 
 Thank you for your interest in this project!
 
----
-
 ## Unite - Social Justice Platform
 
 **Unite** is a dedicated social media platform for amplifying social justice causes and raising awareness on pressing global issues. This platform is designed to:
@@ -102,7 +100,4 @@ Unite was developed by a team who recognized the need for a single, accessible p
 
 With backgrounds in technology and a commitment to positive change, the developers built Unite to empower users to connect, learn, and take meaningful action—all in one dedicated space.
 
-
 ---
-
-This guide provides an overview of Unite’s mission, features, and tech stack, along with a roadmap of what’s to come. Thank you for being part of the journey!
