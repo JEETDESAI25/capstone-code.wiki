@@ -80,7 +80,6 @@ By connecting with a community of like-minded individuals, users can amplify the
 
 ## Upcoming Updates
 
-- **Authentication**: Secure user login.
 - **Posts & Account Page**: User profiles and content sharing.
 - **Post Interactions**: Likes, comments, and more.
 
