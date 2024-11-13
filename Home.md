@@ -1,4 +1,4 @@
-# Welcome to Unite's Wiki Page!
+``# Welcome to Unite's Wiki Page!
 
 Thank you for your interest in this project!
 
@@ -72,6 +72,7 @@ By connecting with a community of like-minded individuals, users can amplify the
 ## Initial UI
 
 ![UI Screenshot 1](https://github.com/user-attachments/assets/3772278e-57b9-4142-86b8-2e0f9a3e7066)
+<img width="1728" alt="Screenshot 2024-11-12 at 4 54 42 PM" src="https://github.com/user-attachments/assets/14addbe4-a953-45ac-94ba-d355f33269ab">
 ![UI Screenshot 2](https://github.com/user-attachments/assets/4c65db2c-2d4f-41e5-8fe5-72dfa50fe993)
 ![UI Screenshot 3](https://github.com/user-attachments/assets/f77331b2-0cbf-428e-a880-f056d09dfc42)
 
