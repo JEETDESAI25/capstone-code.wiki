@@ -73,6 +73,9 @@ By connecting with a community of like-minded individuals, users can amplify the
 <img width="1727" alt="Screenshot 2024-11-26 at 3 57 35 PM" src="https://github.com/user-attachments/assets/a254556f-398b-4aea-b2a8-ce87c489a020">
 <img width="1728" alt="Screenshot 2024-12-10 at 5 00 38 PM" src="https://github.com/user-attachments/assets/d77c4b49-04a9-482c-ba58-467934dcde47">
 <img width="1728" alt="Screenshot 2024-12-10 at 5 00 46 PM" src="https://github.com/user-attachments/assets/8cd58e7b-0ca4-4748-9780-e6670ae1f092">
+<img width="1728" alt="Screenshot 2024-12-10 at 5 01 13 PM" src="https://github.com/user-attachments/assets/cb9d650d-00ed-4ec9-8f04-c316c3c1f328">
+<img width="1728" alt="Screenshot 2024-12-10 at 5 00 56 PM" src="https://github.com/user-attachments/assets/e9664502-e035-4b67-b509-a97493b733c2">
+![UI Screenshot 3](https://github.com/user-attachments/assets/f77331b2-0cbf-428e-a880-f056d09dfc42)
 
 ---
 
