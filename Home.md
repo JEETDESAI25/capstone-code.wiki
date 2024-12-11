@@ -72,10 +72,6 @@ By connecting with a community of like-minded individuals, users can amplify the
 ## Initial UI
 <img width="1727" alt="Screenshot 2024-11-26 at 3 57 35 PM" src="https://github.com/user-attachments/assets/a254556f-398b-4aea-b2a8-ce87c489a020">
 <img width="1728" alt="Screenshot 2024-12-10 at 5 00 38 PM" src="https://github.com/user-attachments/assets/d77c4b49-04a9-482c-ba58-467934dcde47">
-
-<img width="1727" alt="Screenshot 2024-11-26 at 3 57 
-<img width="1728" alt="Screenshot 2024-12-10 at 5 01 13 PM" src="https://g
-<img width="1728" alt="Screenshot 2024-12-10 at 5 00 56 PM" src="http
 <img width="1728" alt="Screenshot 2024-12-10 at 5 00 46 PM" src="https://github.com/user-attachments/assets/8cd58e7b-0ca4-4748-9780-e6670ae1f092">
 s://github.com/user-attachments/assets/2898b251-69a7-4600-ba85-c54667726e1e">
 ithub.com/user-attachments/assets/adbe2c1b-7c2e-4aee-b3dd-20ed618fb513">
