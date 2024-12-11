@@ -81,7 +81,7 @@ By connecting with a community of like-minded individuals, users can amplify the
 
 ## Upcoming Updates
 
-- **Posts & Account Page**: content sharing and Follower/Following.
+- **Posts & Account Page**: content sharing.
 - **Post Interactions**: comments, and more.
 
 ---
